@@ -36,6 +36,11 @@ export const profile: Profile = {
 /** Short dated notes shown on the homepage. Newest first. */
 export const news: { date: string; text: string; href?: string }[] = [
   {
+    date: "Dec 2026",
+    text: "Our paper on evidence-grounded SMT verification of LLM financial answers was accepted to the NeSy-FM workshop at AAAI-27 in Montréal.",
+    href: "https://openreview.net/forum?id=SNDUUmwRJJ",
+  },
+  {
     date: "Oct 2026",
     text: "CulturalRiddles, a community-built benchmark of riddles from 62 cultures, is on arXiv.",
     href: "https://arxiv.org/abs/2610.29968",
