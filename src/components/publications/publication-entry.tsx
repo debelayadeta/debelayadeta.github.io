@@ -8,6 +8,7 @@ import { AuthorList } from "./author-list";
 
 const LINK_LABELS: [keyof Publication["links"], string][] = [
   ["paper", "Paper"],
+  ["openreview", "OpenReview"],
   ["pdf", "PDF"],
   ["arxiv", "arXiv"],
   ["code", "Code"],
@@ -32,7 +33,7 @@ export function PublicationEntry({ pub, compact = false }: { pub: Publication; c
     }
   }
 
-  const titleHref = pub.links.paper ?? pub.links.arxiv ?? pub.links.pdf;
+  const titleHref = pub.links.paper ?? pub.links.openreview ?? pub.links.arxiv ?? pub.links.pdf;
 
   return (
     <article className="py-6" id={pub.id}>

@@ -48,6 +48,21 @@ const culturalRiddlesAuthors = [
 
 export const publications: Publication[] = [
   {
+    id: "smt-verdict-2027",
+    title: "What Does an SMT Verdict Establish? Evidence-Grounded Verification of LLM Financial Answers",
+    authors: ["Samraggi Ghosh", "Debela Desalegn Yadeta", "Chaewon Yoon"],
+    venue: "AAAI-27 Workshop on Neuro-Symbolic AI in Large Foundation Models (NeSy-FM), non-archival",
+    venueShort: "AAAI Workshop",
+    year: 2027,
+    status: "published",
+    topics: ["Neuro-symbolic AI", "LLM verification", "Financial QA"],
+    summary:
+      "Introduces FinEntail-SMT, a neuro-symbolic pipeline that turns an LLM's financial answer into a typed intermediate representation, checks each input against the evidence, and uses the Z3 SMT solver to test whether the constraints entail the claimed value. On 484 FinQA questions plus 16 hand-built cases it reaches 88.4% conclusive verification coverage (up from 30.0%), but about one in five PASS verdicts rests on a wrong formalized value, showing that a solver verdict alone does not guarantee a correct answer: evidence grounding, solver entailment and faithful formalization must be checked together.",
+    links: {
+      openreview: "https://openreview.net/forum?id=SNDUUmwRJJ",
+    },
+  },
+  {
     id: "afri-mcqa-2026",
     title: "Afri-MCQA: Multimodal Cultural Question Answering for African Languages",
     authors: [

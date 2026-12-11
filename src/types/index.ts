@@ -41,7 +41,7 @@ export interface Publication {
   /** Your role, as stated in your CV. */
   role?: string;
   awards?: string[];
-  links: { paper?: string; pdf?: string; code?: string; data?: string; arxiv?: string; doi?: string };
+  links: { paper?: string; openreview?: string; pdf?: string; code?: string; data?: string; arxiv?: string; doi?: string };
   pages?: string;
   /** Verbatim BibTeX. Omit for items without a citable record. */
   bibtex?: string;

@@ -33,7 +33,7 @@ export function scholarlyArticleSchema(pubs: Publication[]) {
       author: p.authors.map((a) => ({ "@type": "Person", name: a })),
       datePublished: String(p.year),
       isPartOf: { "@type": "PublicationIssue", name: p.venue },
-      url: p.links.paper ?? p.links.arxiv,
+      url: p.links.paper ?? p.links.openreview ?? p.links.arxiv,
       sameAs: p.links.doi,
       abstract: p.summary,
     })),
