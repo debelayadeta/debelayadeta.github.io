@@ -1,4 +1,4 @@
-import type { Profile } from "@/types";
+﻿import type { Profile } from "@/types";
 
 /**
  * Central profile data. Edit this file to change your name, bio and links
@@ -20,7 +20,7 @@ export const profile: Profile = {
   ],
   links: [
     { kind: "scholar", label: "Google Scholar", href: "https://scholar.google.com/citations?user=a272tZcAAAAJ" },
-    { kind: "github", label: "GitHub", href: "https://github.com/DebelaDesalegn" },
+    { kind: "github", label: "GitHub", href: "https://github.com/debelayadeta" },
     { kind: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/debela-desalegn430" },
     { kind: "orcid", label: "ORCID", href: "https://orcid.org/0009-0002-1476-2965" },
     { kind: "cv", label: "CV (PDF)", href: "/files/Debela_Desalegn_Yadeta_CV.pdf" },
@@ -37,7 +37,7 @@ export const profile: Profile = {
 export const news: { date: string; text: string; href?: string }[] = [
   {
     date: "Dec 2026",
-    text: "Our paper on evidence-grounded SMT verification of LLM financial answers was accepted to the NeSy-FM workshop at AAAI-27 in Montréal.",
+    text: "Our paper on evidence-grounded SMT verification of LLM financial answers was accepted to the NeSy-FM workshop at AAAI-27 in MontrÃ©al.",
     href: "https://openreview.net/forum?id=SNDUUmwRJJ",
   },
   {
